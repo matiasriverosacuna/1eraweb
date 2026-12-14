@@ -6,7 +6,7 @@ const productos = [
     material: "Vidrio y plástico",
     estado: "Nueva",
     imagen: "img/mesa.png",
-    enlacePago: "#"
+    enlacePago: "https://buy.stripe.com/test_6oU4gz3Lt003aoo9OXgbm00"
   }
 ];
 
